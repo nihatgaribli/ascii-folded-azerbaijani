@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Token cost and reading comprehension in ASCII-folded Azerbaijani: code and results"
+type: software
+authors:
+  - family-names: Garibli
+    given-names: Nihat
+    orcid: "https://orcid.org/0009-0003-4755-6356"
+    affiliation: "Baku State University, Baku, Azerbaijan"
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/nihatgaribli/ascii-folded-azerbaijani"
+keywords:
+  - Azerbaijani
+  - diacritics
+  - tokenization
+  - diacritic restoration
+  - large language models

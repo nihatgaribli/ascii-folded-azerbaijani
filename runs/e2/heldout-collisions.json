@@ -1,0 +1,36 @@
+{
+  "folded_types": 193993,
+  "running_tokens": 2186447,
+  "thresholds": [
+    {
+      "min_second_form_count": 1,
+      "min_second_form_share": 0,
+      "ambiguous_folded_types": 5044,
+      "ambiguous_running_tokens": 781807
+    },
+    {
+      "min_second_form_count": 5,
+      "min_second_form_share": 0,
+      "ambiguous_folded_types": 497,
+      "ambiguous_running_tokens": 381240
+    },
+    {
+      "min_second_form_count": 10,
+      "min_second_form_share": 0,
+      "ambiguous_folded_types": 215,
+      "ambiguous_running_tokens": 283491
+    },
+    {
+      "min_second_form_count": 5,
+      "min_second_form_share": 0.01,
+      "ambiguous_folded_types": 455,
+      "ambiguous_running_tokens": 162934
+    },
+    {
+      "min_second_form_count": 5,
+      "min_second_form_share": 0.05,
+      "ambiguous_folded_types": 383,
+      "ambiguous_running_tokens": 107611
+    }
+  ]
+}

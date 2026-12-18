@@ -1,0 +1,30 @@
+{
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "checkpoint": "models--Qwen--Qwen3-1.7B",
+  "torch": "2.13.0+cu132",
+  "transformers": "5.12.1",
+  "limit": null,
+  "conditions": [
+    "standard",
+    "ascii",
+    "restored_dictionary",
+    "schwa",
+    "dotless_i",
+    "s_cedilla",
+    "c_cedilla",
+    "g_breve",
+    "o_diaeresis",
+    "u_diaeresis",
+    "english",
+    "restored_byt5"
+  ],
+  "quantized_nf4": true,
+  "data_sha256": {
+    "azj_Latn.jsonl": "b5a02d1ab513c7aa59866621a5db9a28640de113879e0e0b0ff0f5b9a11807ac",
+    "eng_Latn.jsonl": "15af884c2b5994fdc71199e79d553a1864b08ce1b31894aa87f6be925a064a31",
+    "belebele_restored.jsonl": "f8931c2c81ff190cf5dbc18fcae7ac1855b804292cf2c7dc3f797b7e5c670f50"
+  },
+  "dictionary_sha256": "aa26dce20d4d6a1fc87c43cbc7ae72fef7e90aab20ccab21c4e0e2a9e685e117",
+  "script_sha256": "2d1f27a3879c1a604e9119b8d4d89f401f672b3a286a8afba96ced96049a538c",
+  "seed": 42
+}

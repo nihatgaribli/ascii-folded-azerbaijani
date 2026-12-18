@@ -1,0 +1,113 @@
+{
+  "checkpoint": "C:\\Users\\Nihat\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-8B\\snapshots\\b968826d9c46dd6066d109eabc6255188de91218",
+  "device": "cuda",
+  "torch": "2.13.0+cu132",
+  "method": "few_shot",
+  "quantized_nf4": true,
+  "transformers": "5.12.1",
+  "batch_size": 12,
+  "max_bytes": 256,
+  "limit": null,
+  "standalone_only": true,
+  "aztext_revision": null,
+  "script_sha256": "6be9bbe022f9ffb0e1bca0b1e2d01c3b76d653c43f99279d9b19d9d4477c7011",
+  "inputs_sha256": {
+    "test.jsonl": "48e1bb9f6991bf223fc3e1b347a1020d091874c1f69d1068b45c4a00c59f26ec",
+    "azj_Latn.devtest": "dd91acbcbe6cd5b7cad71c30513576ef482ee6a0caa401f8aa64aceaa726d650",
+    "dictionary.json": "aa26dce20d4d6a1fc87c43cbc7ae72fef7e90aab20ccab21c4e0e2a9e685e117"
+  },
+  "flores_devtest": {
+    "words": 19051,
+    "correct_words": 7227,
+    "changed_words": 12624,
+    "correct_changed_words": 801,
+    "gold_marks": 22780,
+    "predicted_marks": 1593,
+    "correct_marks": 1581,
+    "word_accuracy": 0.37935016534565114,
+    "changed_word_accuracy": 0.06345057034220532,
+    "diacritic_position_f1": 0.12973372174127107,
+    "total_restore_seconds": 1261.8360302,
+    "input_tokens": 272109,
+    "output_tokens": 65068,
+    "chunks": 1039,
+    "invalid_chunks": 828,
+    "sentences": 1012,
+    "unique_inputs": 1012,
+    "baselines": {
+      "identity": {
+        "words": 19051,
+        "correct_words": 6427,
+        "changed_words": 12624,
+        "correct_changed_words": 0,
+        "gold_marks": 22780,
+        "predicted_marks": 0,
+        "correct_marks": 0,
+        "word_accuracy": 0.3373576190226235,
+        "changed_word_accuracy": 0.0,
+        "diacritic_position_f1": 0.0,
+        "total_restore_seconds": 0.0001679
+      },
+      "dictionary": {
+        "words": 19051,
+        "correct_words": 18634,
+        "changed_words": 12624,
+        "correct_changed_words": 12271,
+        "gold_marks": 22780,
+        "predicted_marks": 22283,
+        "correct_marks": 22181,
+        "word_accuracy": 0.9781113852291218,
+        "changed_word_accuracy": 0.9720373891001267,
+        "diacritic_position_f1": 0.9844440006213523,
+        "total_restore_seconds": 0.0590883
+      }
+    }
+  },
+  "wiki_test": {
+    "words": 33430,
+    "correct_words": 13828,
+    "changed_words": 21673,
+    "correct_changed_words": 2083,
+    "gold_marks": 37745,
+    "predicted_marks": 3886,
+    "correct_marks": 3841,
+    "word_accuracy": 0.41364044271612327,
+    "changed_word_accuracy": 0.09611036773866101,
+    "diacritic_position_f1": 0.1845259542168096,
+    "total_restore_seconds": 3992.1905781,
+    "input_tokens": 746649,
+    "output_tokens": 124410,
+    "chunks": 3055,
+    "invalid_chunks": 2058,
+    "sentences": 3000,
+    "unique_inputs": 3000,
+    "baselines": {
+      "identity": {
+        "words": 33430,
+        "correct_words": 11757,
+        "changed_words": 21673,
+        "correct_changed_words": 0,
+        "gold_marks": 37745,
+        "predicted_marks": 0,
+        "correct_marks": 0,
+        "word_accuracy": 0.3516900987137302,
+        "changed_word_accuracy": 0.0,
+        "diacritic_position_f1": 0.0,
+        "total_restore_seconds": 0.0004314
+      },
+      "dictionary": {
+        "words": 33430,
+        "correct_words": 32521,
+        "changed_words": 21673,
+        "correct_changed_words": 21005,
+        "gold_marks": 37745,
+        "predicted_marks": 37116,
+        "correct_marks": 36769,
+        "word_accuracy": 0.9728088543224649,
+        "changed_word_accuracy": 0.9691782402067088,
+        "diacritic_position_f1": 0.9823272464968408,
+        "total_restore_seconds": 0.1052631
+      }
+    }
+  }
+}

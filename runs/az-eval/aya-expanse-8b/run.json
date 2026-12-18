@@ -1,0 +1,22 @@
+{
+  "benchmark_revision": "9b5f0f4b49c9e5bdfc99bb40ead292284b53ef9a",
+  "data_sha256": "c3b33f006e1393cbda8fd042a387c7c969657d183090ba60ecd7d2374e75f7b4",
+  "dictionary_sha256": "aa26dce20d4d6a1fc87c43cbc7ae72fef7e90aab20ccab21c4e0e2a9e685e117",
+  "script_sha256": "84fd870e53d680438ae39f598ff7857cc1c69975ce22a773a7e7631a77b829c3",
+  "scorer_sha256": "34b179e7a1f19e2f787e468c2c4337f54fa190bef49f5e614e32e19cb93f57b1",
+  "generator_sha256": "c1a13e7f487770bcaf5b9ed9eb2839cd824ea8a4e1434459a3ff424edb5aa828",
+  "model": "models--CohereLabs--aya-expanse-8b",
+  "model_revision": "5062468bf9bc0c6035fd64e06274333ec127d980",
+  "device": "cuda",
+  "torch": "2.13.0+cu132",
+  "transformers": "5.12.1",
+  "quantized_nf4": true,
+  "generation": {
+    "max_new_tokens": 32,
+    "do_sample": false,
+    "temperature": 0.0,
+    "seed": 42,
+    "batch_size": 8
+  },
+  "limit": null
+}
