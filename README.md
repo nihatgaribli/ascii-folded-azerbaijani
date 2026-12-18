@@ -1,5 +1,7 @@
 # Token cost and reading comprehension in ASCII-folded Azerbaijani
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25386190.svg)](https://doi.org/10.5281/zenodo.25386190)
+
 Code and results for a study of Azerbaijani typed without its special letters
 (ə ı ş ç ğ ö ü written as e i s c g o u). The study measures
 
@@ -86,4 +88,5 @@ respective models, listed in `data/SOURCES.md`.
 
 ## Citation
 
-See `CITATION.cff`.
+Archived on Zenodo: version 1.0.0, https://doi.org/10.5281/zenodo.25386191 (all versions:
+https://doi.org/10.5281/zenodo.25386190). See `CITATION.cff`.

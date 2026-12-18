@@ -9,6 +9,14 @@ authors:
     affiliation: "Baku State University, Baku, Azerbaijan"
 version: 1.0.0
 date-released: 2026-12-18
+doi: 10.5281/zenodo.25386190
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25386190
+    description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.25386191
+    description: Version 1.0.0
 license: MIT
 repository-code: "https://github.com/nihatgaribli/ascii-folded-azerbaijani"
 keywords:
