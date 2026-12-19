@@ -1,0 +1,201 @@
+{
+  "dictionary": {
+    "changed_words": 55637,
+    "wrong_changed_words": 1339,
+    "changed_word_accuracy": 0.9759332818088682,
+    "items_exact": 231,
+    "items_with_errors": 669,
+    "models": {
+      "qwen3-8b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": 0.0
+      },
+      "qwen3-4b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": 0.0014947683109118087
+      },
+      "qwen3-1.7b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": 0.005979073243647235
+      },
+      "mamaylm-gemma-3-4b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": -0.005979073243647235
+      },
+      "aya-expanse-8b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": 0.004484304932735426
+      }
+    }
+  },
+  "byt5_1k": {
+    "changed_words": 55637,
+    "wrong_changed_words": 21109,
+    "changed_word_accuracy": 0.6205942088897676,
+    "items_exact": 7,
+    "items_with_errors": 893,
+    "models": {
+      "qwen3-8b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": -0.014557670772676373
+      },
+      "qwen3-4b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": -0.05039193729003359
+      },
+      "qwen3-1.7b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": -0.0033594624860022394
+      },
+      "mamaylm-gemma-3-4b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": -0.015677491601343786
+      },
+      "aya-expanse-8b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": -0.0167973124300112
+      }
+    }
+  },
+  "byt5_15k": {
+    "changed_words": 55637,
+    "wrong_changed_words": 767,
+    "changed_word_accuracy": 0.9862142099681867,
+    "items_exact": 313,
+    "items_with_errors": 587,
+    "models": {
+      "qwen3-8b": {
+        "restored_minus_standard_exact_items": -0.003194888178913738,
+        "restored_minus_standard_items_with_errors": -0.015332197614991482
+      },
+      "qwen3-4b": {
+        "restored_minus_standard_exact_items": 0.003194888178913738,
+        "restored_minus_standard_items_with_errors": 0.0017035775127768314
+      },
+      "qwen3-1.7b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": 0.0017035775127768314
+      },
+      "mamaylm-gemma-3-4b": {
+        "restored_minus_standard_exact_items": 0.003194888178913738,
+        "restored_minus_standard_items_with_errors": 0.008517887563884156
+      },
+      "aya-expanse-8b": {
+        "restored_minus_standard_exact_items": 0.0,
+        "restored_minus_standard_items_with_errors": -0.0034071550255536627
+      }
+    }
+  },
+  "fold_flip_margins": {
+    "qwen3-8b": {
+      "lost": {
+        "n": 105,
+        "median_gap_standard": 0.9999998807907104,
+        "median_gap_folded": 0.625
+      },
+      "both_incorrect": {
+        "n": 214,
+        "median_gap_standard": 0.875,
+        "median_gap_folded": 1.0000000298023224
+      },
+      "both_correct": {
+        "n": 523,
+        "median_gap_standard": 2.625,
+        "median_gap_folded": 2.125
+      },
+      "gained": {
+        "n": 58,
+        "median_gap_standard": 0.5,
+        "median_gap_folded": 0.5
+      }
+    },
+    "qwen3-4b": {
+      "both_correct": {
+        "n": 433,
+        "median_gap_standard": 3.9999998956918716,
+        "median_gap_folded": 3.1250000447034836
+      },
+      "lost": {
+        "n": 120,
+        "median_gap_standard": 2.0625001043081284,
+        "median_gap_folded": 1.0
+      },
+      "both_incorrect": {
+        "n": 290,
+        "median_gap_standard": 1.7499999701976776,
+        "median_gap_folded": 1.4999999850988388
+      },
+      "gained": {
+        "n": 57,
+        "median_gap_standard": 1.0,
+        "median_gap_folded": 0.875
+      }
+    },
+    "qwen3-1.7b": {
+      "both_incorrect": {
+        "n": 439,
+        "median_gap_standard": 1.25,
+        "median_gap_folded": 1.2500000298023224
+      },
+      "gained": {
+        "n": 94,
+        "median_gap_standard": 1.1249999403953552,
+        "median_gap_folded": 1.3750000149011612
+      },
+      "both_correct": {
+        "n": 244,
+        "median_gap_standard": 2.375000014901161,
+        "median_gap_folded": 1.9999999403953552
+      },
+      "lost": {
+        "n": 123,
+        "median_gap_standard": 1.2500000298023224,
+        "median_gap_folded": 0.8749999403953552
+      }
+    },
+    "mamaylm-gemma-3-4b": {
+      "both_incorrect": {
+        "n": 367,
+        "median_gap_standard": 1.7499999701976776,
+        "median_gap_folded": 1.625
+      },
+      "both_correct": {
+        "n": 354,
+        "median_gap_standard": 3.5000000409781933,
+        "median_gap_folded": 2.8749999329447746
+      },
+      "lost": {
+        "n": 123,
+        "median_gap_standard": 1.4999999701976776,
+        "median_gap_folded": 0.9999999403953552
+      },
+      "gained": {
+        "n": 56,
+        "median_gap_standard": 1.0000000596046448,
+        "median_gap_folded": 1.3749999552965164
+      }
+    },
+    "aya-expanse-8b": {
+      "both_incorrect": {
+        "n": 413,
+        "median_gap_standard": 2.500000089406967,
+        "median_gap_folded": 2.6249999701976776
+      },
+      "lost": {
+        "n": 99,
+        "median_gap_standard": 2.624999977648258,
+        "median_gap_folded": 1.7500000298023224
+      },
+      "both_correct": {
+        "n": 300,
+        "median_gap_standard": 5.468749826774001,
+        "median_gap_folded": 5.12499987334013
+      },
+      "gained": {
+        "n": 88,
+        "median_gap_standard": 1.6249999701976776,
+        "median_gap_folded": 2.562499985098839
+      }
+    }
+  }
+}

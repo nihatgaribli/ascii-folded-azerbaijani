@@ -29,10 +29,12 @@ def read_rows(path):
     return indexed
 
 
-def make_prompt(texts, english):
+def make_prompt(texts, english, fold_instruction=False):
     passage, question, *choices = texts
     listing = "\n".join(f"{letter}. {answer}" for letter, answer in zip(LABELS, choices, strict=True))
     instruction = "Choose the correct answer based on the passage." if english else "Mətnə əsasən düzgün cavabı seçin."
+    if fold_instruction:  # sensitivity condition: the instruction line is folded along with the item
+        instruction = strip(instruction)
     answer = "Answer" if english else "Cavab"
     return f"{instruction}\n\n{passage}\n\n{question}\n{listing}\n\n{answer}:"
 
@@ -69,6 +71,8 @@ def make_examples(data, conditions, dictionary, limit, restored=None):
                 texts = restored[key]
                 if tuple(map(strip, texts)) != tuple(map(strip, standard)):
                     raise ValueError(f"Restored fields do not fold back to the source: {key}")
+            elif condition == "ascii_prompt":
+                texts = tuple(strip(text) for text in standard)
             else:
                 texts = tuple(strip(text, condition) for text in standard)
             variants.append(((*key, condition, gold, texts != standard, restoration_ns), texts))
@@ -104,7 +108,7 @@ def encode_item(variants, tokenizer, bos, context):
             texts = crop(texts, fraction)
             if comparison is not None:
                 changed = texts != comparison
-            prompt = make_prompt(texts, condition == "english")
+            prompt = make_prompt(texts, condition == "english", condition == "ascii_prompt")
             ids, answers = encode_labels(tokenizer, prompt, bos)
             encoded.append(((link, number, condition, gold, changed, elapsed, fraction < 1000), ids, answers))
         return encoded
@@ -191,7 +195,7 @@ def main():
     parser.add_argument("--batch-size", type=int, default=12)
     parser.add_argument("--limit", type=int)
     parser.add_argument("--4bit", dest="quantize", action="store_true")
-    parser.add_argument("--conditions", nargs="+", choices=(*CONDITIONS, "restored_byt5"), default=CONDITIONS)
+    parser.add_argument("--conditions", nargs="+", choices=(*CONDITIONS, "restored_byt5", "ascii_prompt"), default=CONDITIONS)
     args = parser.parse_args()
     if args.batch_size <= 0 or (args.limit is not None and not 1 <= args.limit <= 900):
         parser.error("batch size must be positive and limit must be between 1 and 900")

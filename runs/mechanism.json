@@ -1,0 +1,324 @@
+{
+  "n_items": 900,
+  "plausible_groups": 455,
+  "dictionary_on_belebele": {
+    "changed_words": 55637,
+    "wrong_changed_words": 1339,
+    "changed_word_accuracy": 0.9759332818088682,
+    "items_exact": 231,
+    "items_with_errors": 669
+  },
+  "arms": {
+    "ascii": {
+      "mean_chars_changed": 112.49555555555555,
+      "qwen3-8b_mean_tokens_removed": 72.43444444444444,
+      "qwen3-8b_accuracy_change": -0.052222222222222225,
+      "qwen3-4b_mean_tokens_removed": 72.43444444444444,
+      "qwen3-4b_accuracy_change": -0.07,
+      "qwen3-1.7b_mean_tokens_removed": 72.43444444444444,
+      "qwen3-1.7b_accuracy_change": -0.03222222222222222,
+      "mamaylm-gemma-3-4b_mean_tokens_removed": 39.37111111111111,
+      "mamaylm-gemma-3-4b_accuracy_change": -0.07444444444444444,
+      "aya-expanse-8b_mean_tokens_removed": 68.20111111111112,
+      "aya-expanse-8b_accuracy_change": -0.012222222222222223
+    },
+    "schwa": {
+      "mean_chars_changed": 58.75111111111111,
+      "qwen3-8b_mean_tokens_removed": 71.05666666666667,
+      "qwen3-8b_accuracy_change": -0.028888888888888888,
+      "qwen3-4b_mean_tokens_removed": 71.05666666666667,
+      "qwen3-4b_accuracy_change": -0.043333333333333335,
+      "qwen3-1.7b_mean_tokens_removed": 71.05666666666667,
+      "qwen3-1.7b_accuracy_change": -0.014444444444444444,
+      "mamaylm-gemma-3-4b_mean_tokens_removed": 38.37555555555556,
+      "mamaylm-gemma-3-4b_accuracy_change": -0.04,
+      "aya-expanse-8b_mean_tokens_removed": 71.96444444444444,
+      "aya-expanse-8b_accuracy_change": 0.011111111111111112
+    },
+    "dotless_i": {
+      "mean_chars_changed": 21.586666666666666,
+      "qwen3-8b_mean_tokens_removed": -2.2866666666666666,
+      "qwen3-8b_accuracy_change": -0.023333333333333334,
+      "qwen3-4b_mean_tokens_removed": -2.2866666666666666,
+      "qwen3-4b_accuracy_change": -0.022222222222222223,
+      "qwen3-1.7b_mean_tokens_removed": -2.2866666666666666,
+      "qwen3-1.7b_accuracy_change": -0.0077777777777777776,
+      "mamaylm-gemma-3-4b_mean_tokens_removed": -2.6344444444444446,
+      "mamaylm-gemma-3-4b_accuracy_change": -0.01,
+      "aya-expanse-8b_mean_tokens_removed": -6.23,
+      "aya-expanse-8b_accuracy_change": -0.0077777777777777776
+    },
+    "s_cedilla": {
+      "mean_chars_changed": 9.221111111111112,
+      "qwen3-8b_mean_tokens_removed": 0.36777777777777776,
+      "qwen3-8b_accuracy_change": -0.005555555555555556,
+      "qwen3-4b_mean_tokens_removed": 0.36777777777777776,
+      "qwen3-4b_accuracy_change": -0.03777777777777778,
+      "qwen3-1.7b_mean_tokens_removed": 0.36777777777777776,
+      "qwen3-1.7b_accuracy_change": -0.006666666666666667,
+      "mamaylm-gemma-3-4b_mean_tokens_removed": -0.8633333333333333,
+      "mamaylm-gemma-3-4b_accuracy_change": -0.01,
+      "aya-expanse-8b_mean_tokens_removed": -0.3811111111111111,
+      "aya-expanse-8b_accuracy_change": -0.012222222222222223
+    },
+    "c_cedilla": {
+      "mean_chars_changed": 5.331111111111111,
+      "qwen3-8b_mean_tokens_removed": -0.46,
+      "qwen3-8b_accuracy_change": -0.0077777777777777776,
+      "qwen3-4b_mean_tokens_removed": -0.46,
+      "qwen3-4b_accuracy_change": 0.0022222222222222222,
+      "qwen3-1.7b_mean_tokens_removed": -0.46,
+      "qwen3-1.7b_accuracy_change": -0.013333333333333334,
+      "mamaylm-gemma-3-4b_mean_tokens_removed": -1.67,
+      "mamaylm-gemma-3-4b_accuracy_change": 0.0,
+      "aya-expanse-8b_mean_tokens_removed": 0.024444444444444446,
+      "aya-expanse-8b_accuracy_change": -0.015555555555555555
+    },
+    "g_breve": {
+      "mean_chars_changed": 3.0944444444444446,
+      "qwen3-8b_mean_tokens_removed": -1.8,
+      "qwen3-8b_accuracy_change": -0.0022222222222222222,
+      "qwen3-4b_mean_tokens_removed": -1.8,
+      "qwen3-4b_accuracy_change": -0.0011111111111111111,
+      "qwen3-1.7b_mean_tokens_removed": -1.8,
+      "qwen3-1.7b_accuracy_change": -0.01,
+      "mamaylm-gemma-3-4b_mean_tokens_removed": -1.7677777777777777,
+      "mamaylm-gemma-3-4b_accuracy_change": 0.0011111111111111111,
+      "aya-expanse-8b_mean_tokens_removed": -2.1822222222222223,
+      "aya-expanse-8b_accuracy_change": 0.0
+    },
+    "o_diaeresis": {
+      "mean_chars_changed": 3.72,
+      "qwen3-8b_mean_tokens_removed": 0.7666666666666667,
+      "qwen3-8b_accuracy_change": -0.0033333333333333335,
+      "qwen3-4b_mean_tokens_removed": 0.7666666666666667,
+      "qwen3-4b_accuracy_change": -0.0044444444444444444,
+      "qwen3-1.7b_mean_tokens_removed": 0.7666666666666667,
+      "qwen3-1.7b_accuracy_change": 0.0044444444444444444,
+      "mamaylm-gemma-3-4b_mean_tokens_removed": 0.35333333333333333,
+      "mamaylm-gemma-3-4b_accuracy_change": -0.008888888888888889,
+      "aya-expanse-8b_mean_tokens_removed": -0.052222222222222225,
+      "aya-expanse-8b_accuracy_change": 0.0044444444444444444
+    },
+    "u_diaeresis": {
+      "mean_chars_changed": 10.79111111111111,
+      "qwen3-8b_mean_tokens_removed": -0.6977777777777778,
+      "qwen3-8b_accuracy_change": -0.006666666666666667,
+      "qwen3-4b_mean_tokens_removed": -0.6977777777777778,
+      "qwen3-4b_accuracy_change": -0.0044444444444444444,
+      "qwen3-1.7b_mean_tokens_removed": -0.6977777777777778,
+      "qwen3-1.7b_accuracy_change": -0.008888888888888889,
+      "mamaylm-gemma-3-4b_mean_tokens_removed": -0.03111111111111111,
+      "mamaylm-gemma-3-4b_accuracy_change": -0.015555555555555555,
+      "aya-expanse-8b_mean_tokens_removed": -0.2088888888888889,
+      "aya-expanse-8b_accuracy_change": -0.0022222222222222222
+    }
+  },
+  "models": {
+    "qwen3-8b": {
+      "dictionary_minus_standard_exact_items": {
+        "n": 231,
+        "delta": 0.0
+      },
+      "dictionary_minus_standard_items_with_errors": {
+        "n": 669,
+        "delta": 0.0
+      },
+      "fold_regression": {
+        "predictors": [
+          "intercept",
+          "z_ambiguous_word_share",
+          "z_token_share_removed"
+        ],
+        "terms": [
+          {
+            "coef": -0.052222222222222225,
+            "ci": [
+              -0.08041415774568651,
+              -0.025023632585181203
+            ]
+          },
+          {
+            "coef": -0.0214099949024503,
+            "ci": [
+              -0.051087221347131874,
+              0.006604199045835754
+            ]
+          },
+          {
+            "coef": 0.0021256257127469876,
+            "ci": [
+              -0.02489963875896765,
+              0.028719355719092662
+            ]
+          }
+        ],
+        "corr_ambiguous_vs_token_share": -0.13709636247310913
+      }
+    },
+    "qwen3-4b": {
+      "dictionary_minus_standard_exact_items": {
+        "n": 231,
+        "delta": 0.0
+      },
+      "dictionary_minus_standard_items_with_errors": {
+        "n": 669,
+        "delta": 0.0014947683109118087
+      },
+      "fold_regression": {
+        "predictors": [
+          "intercept",
+          "z_ambiguous_word_share",
+          "z_token_share_removed"
+        ],
+        "terms": [
+          {
+            "coef": -0.07000000000000003,
+            "ci": [
+              -0.10069130465348482,
+              -0.04065909560461565
+            ]
+          },
+          {
+            "coef": 0.007040687399029466,
+            "ci": [
+              -0.02333988591795284,
+              0.036518944932912314
+            ]
+          },
+          {
+            "coef": -0.016517476282571053,
+            "ci": [
+              -0.04388492431868017,
+              0.011154587984640835
+            ]
+          }
+        ],
+        "corr_ambiguous_vs_token_share": -0.13709636247310913
+      }
+    },
+    "qwen3-1.7b": {
+      "dictionary_minus_standard_exact_items": {
+        "n": 231,
+        "delta": 0.0
+      },
+      "dictionary_minus_standard_items_with_errors": {
+        "n": 669,
+        "delta": 0.005979073243647235
+      },
+      "fold_regression": {
+        "predictors": [
+          "intercept",
+          "z_ambiguous_word_share",
+          "z_token_share_removed"
+        ],
+        "terms": [
+          {
+            "coef": -0.03222222222222224,
+            "ci": [
+              -0.06310910037094268,
+              -0.000254535013201781
+            ]
+          },
+          {
+            "coef": -0.008952835372928462,
+            "ci": [
+              -0.04297368745192302,
+              0.025629785125294423
+            ]
+          },
+          {
+            "coef": 0.015073824664328777,
+            "ci": [
+              -0.02031176643426639,
+              0.05152453562785244
+            ]
+          }
+        ],
+        "corr_ambiguous_vs_token_share": -0.13709636247310913
+      }
+    },
+    "mamaylm-gemma-3-4b": {
+      "dictionary_minus_standard_exact_items": {
+        "n": 231,
+        "delta": 0.0
+      },
+      "dictionary_minus_standard_items_with_errors": {
+        "n": 669,
+        "delta": -0.005979073243647235
+      },
+      "fold_regression": {
+        "predictors": [
+          "intercept",
+          "z_ambiguous_word_share",
+          "z_token_share_removed"
+        ],
+        "terms": [
+          {
+            "coef": -0.07444444444444448,
+            "ci": [
+              -0.1041378203153643,
+              -0.044823383570830246
+            ]
+          },
+          {
+            "coef": -0.014558532060380068,
+            "ci": [
+              -0.04275479917621752,
+              0.013983820567002708
+            ]
+          },
+          {
+            "coef": -0.01695012406078486,
+            "ci": [
+              -0.04787871319237218,
+              0.01432682491011309
+            ]
+          }
+        ],
+        "corr_ambiguous_vs_token_share": -0.16378113017543708
+      }
+    },
+    "aya-expanse-8b": {
+      "dictionary_minus_standard_exact_items": {
+        "n": 231,
+        "delta": 0.0
+      },
+      "dictionary_minus_standard_items_with_errors": {
+        "n": 669,
+        "delta": 0.004484304932735426
+      },
+      "fold_regression": {
+        "predictors": [
+          "intercept",
+          "z_ambiguous_word_share",
+          "z_token_share_removed"
+        ],
+        "terms": [
+          {
+            "coef": -0.01222222222222223,
+            "ci": [
+              -0.042386639161103794,
+              0.018328690993030135
+            ]
+          },
+          {
+            "coef": -0.0014697121497335291,
+            "ci": [
+              -0.03231359001647026,
+              0.029401094252270058
+            ]
+          },
+          {
+            "coef": 0.010455538580877215,
+            "ci": [
+              -0.018617037636205806,
+              0.03945544009512571
+            ]
+          }
+        ],
+        "corr_ambiguous_vs_token_share": -0.21543273100575594
+      }
+    }
+  }
+}

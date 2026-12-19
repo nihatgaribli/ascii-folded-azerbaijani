@@ -1,0 +1,73 @@
+{
+  "qwen3-1.7b-bf16": {
+    "ascii": {
+      "accuracy": 0.43333333333333335,
+      "n": 900,
+      "mean_model_input_tokens": 296.2033333333333,
+      "n_passages_truncated": 0,
+      "n_changed_vs_standard": 900,
+      "vs_standard": {
+        "delta": -0.017777777777777778,
+        "cluster_bootstrap_95_ci": [
+          -0.05105722352743645,
+          0.01650210450560474
+        ],
+        "wins": 107,
+        "losses": 123,
+        "mcnemar_exact_p": 0.32263335979354757,
+        "cluster_sign_flip_p": 0.3341665833416658,
+        "cluster_holm_p": 0.3341665833416658
+      },
+      "vs_standard_affected_items": {
+        "delta": -0.017777777777777778,
+        "cluster_bootstrap_95_ci": [
+          -0.05105722352743645,
+          0.01650210450560474
+        ],
+        "wins": 107,
+        "losses": 123,
+        "mcnemar_exact_p": 0.32263335979354757,
+        "cluster_sign_flip_p": 0.3341665833416658
+      }
+    },
+    "restored_dictionary": {
+      "accuracy": 0.44222222222222224,
+      "n": 900,
+      "mean_model_input_tokens": 367.4322222222222,
+      "n_passages_truncated": 0,
+      "restoration_ms_p50": 0.2403,
+      "restoration_ms_p95": 0.3798449999999999,
+      "n_changed_vs_standard": 669,
+      "vs_standard": {
+        "delta": -0.008888888888888889,
+        "cluster_bootstrap_95_ci": [
+          -0.02249718785151856,
+          0.004338748852260894
+        ],
+        "wins": 13,
+        "losses": 21,
+        "mcnemar_exact_p": 0.22948101302608848,
+        "cluster_sign_flip_p": 0.24337566243375663,
+        "cluster_holm_p": 0.48675132486751327
+      },
+      "vs_ascii": {
+        "delta": 0.008888888888888889,
+        "cluster_bootstrap_95_ci": [
+          -0.024471635150166853,
+          0.041526466854335704
+        ],
+        "wins": 117,
+        "losses": 109,
+        "mcnemar_exact_p": 0.6415752278066226,
+        "cluster_sign_flip_p": 0.6380361963803619,
+        "cluster_holm_p": 0.6380361963803619
+      }
+    },
+    "standard": {
+      "accuracy": 0.45111111111111113,
+      "n": 900,
+      "mean_model_input_tokens": 368.6377777777778,
+      "n_passages_truncated": 0
+    }
+  }
+}

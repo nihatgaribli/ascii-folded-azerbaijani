@@ -7,8 +7,8 @@ authors:
     given-names: Nihat
     orcid: "https://orcid.org/0009-0003-4755-6356"
     affiliation: "Baku State University, Baku, Azerbaijan"
-version: 1.0.0
-date-released: 2026-12-18
+version: 1.1.0
+date-released: 2026-12-20
 doi: 10.5281/zenodo.25386190
 identifiers:
   - type: doi
