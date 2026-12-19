@@ -15,6 +15,9 @@ identifiers:
     value: 10.5281/zenodo.25386190
     description: Concept DOI (all versions)
   - type: doi
+    value: 10.5281/zenodo.25431823
+    description: Version 1.1.0
+  - type: doi
     value: 10.5281/zenodo.25386191
     description: Version 1.0.0
 license: MIT

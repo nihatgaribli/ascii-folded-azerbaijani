@@ -107,5 +107,5 @@ respective models, listed in `data/SOURCES.md`.
 
 ## Citation
 
-Archived on Zenodo (all versions: https://doi.org/10.5281/zenodo.25386190); version 1.0.0 is
-https://doi.org/10.5281/zenodo.25386191. See `CITATION.cff`.
+Archived on Zenodo (all versions: https://doi.org/10.5281/zenodo.25386190). Version 1.1.0:
+https://doi.org/10.5281/zenodo.25431823; version 1.0.0: https://doi.org/10.5281/zenodo.25386191. See `CITATION.cff`.
