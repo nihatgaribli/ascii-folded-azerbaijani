@@ -28,6 +28,7 @@ Code and results for a study of Azerbaijani typed without its special letters
 | `src/mechanism.py` | Post hoc analysis: per-arm characters and tokens changed, dictionary residuals, item-level regression |
 | `src/restoration_residuals.py` | Word-level restoration quality on Belebele per restorer; confidence margins of answers that folding flips |
 | `src/plot_results.py` | Single-letter ablation figure |
+| `src/plot_forest.py` | Paper Figure 1: forest plot of folding and restoration (five models) and the Qwen3-4B single-letter arms, from `runs/e3-15k/summary.json` |
 | `tests/` | Unit tests for folding and scoring |
 | `data/SOURCES.md` | Versions, licences and SHA-256 digests of all inputs |
 | `runs/` | All result files reported in the paper (see below) |
